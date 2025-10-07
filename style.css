@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  max-width: 300px;
+}
+
+.boutons {
+  display: flex;
+  gap: 10px;
+}
+
+#colorer {
+  margin-top: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 60%;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid #000;
+}
+
+tr.nourriture {
+  background-color: #ffd1a9;
+}
